@@ -33,10 +33,5 @@ FakeHire AI is a Machine Learning project that predicts whether an online job po
 - **Recall:** 83.24%
 - **F1-Score:** 89.16%
 
-## How to Run
-1. Open `FakeHire_AI.ipynb` in Google Colab.
-2. Run all cells.
-3. View the results and model evaluation.
-
 ## Author
 Musaib Ali
